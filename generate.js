@@ -206,7 +206,7 @@ function page({ title, description, active, depth = 0, body, extraHead = '', bod
 ${extraHead}
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
-${hideNav ? `<a href="${p}index.html" class="bkx-home-logo"><img src="${p}images/bkmlogo.png" alt="BK Media"></a>` : nav(active, depth)}
+${hideNav ? `<a href="${p}index.html" class="bkx-home-logo"><img src="${p}images/bkmlogo-light.png" alt="BK Media"></a>` : nav(active, depth)}
 ${body}
 ${tailSection ? `<div class="bkx-cf-wrap">${tailSection}${footer(depth)}</div>` : footer(depth)}
 <script src="${p}js/main.js"></script>

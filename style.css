@@ -64,7 +64,7 @@ button{font-family:inherit;cursor:pointer;}
 /* ---- Header: floating identity + full-screen menu (sitewide) ---- */
 .brand{display:flex;align-items:center;gap:8px;font-family:var(--font-head);font-weight:800;font-size:1.25rem;}
 .brand-logo{height:50px;width:auto;mix-blend-mode:multiply;}
-.footer-brand .brand-logo{height:60px;}
+.footer-brand .brand-logo{height:52px;}
 
 .bkx-float-nav{
   position:fixed;top:34px;left:50%;transform:translateX(-50%);z-index:300;width:min(1180px, calc(100% - 32px));
@@ -75,18 +75,18 @@ button{font-family:inherit;cursor:pointer;}
 }
 .bkx-float-brand{
   display:inline-flex;align-items:center;background:#fff;flex-shrink:0;
-  border-radius:999px;padding:4px 8px;
+  border-radius:999px;padding:5px 18px;
 }
-.bkx-float-brand img{height:40px;width:auto;display:block;}
+.bkx-float-brand img{height:32px;width:auto;display:block;}
 
 .bkx-home-logo{
   position:fixed;top:24px;left:28px;z-index:300;
   display:inline-flex;align-items:center;
-  background:#fff;border-radius:999px;padding:4px 8px;
-  box-shadow:0 4px 20px rgba(0,0,0,0.18);
+  background:none;border-radius:0;padding:0;
+  filter:drop-shadow(0 2px 10px rgba(0,0,0,0.55));
   transition:transform .25s ease, box-shadow .25s ease;
 }
-.bkx-home-logo img{height:44px;width:auto;display:block;}
+.bkx-home-logo img{height:48px;width:auto;display:block;}
 .bkx-home-logo:hover{transform:scale(1.04);box-shadow:0 8px 28px rgba(0,0,0,0.25);}
 
 .bkx-float-links{display:flex;align-items:center;gap:30px;}
