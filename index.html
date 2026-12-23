@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | BK Media</title>
+<meta name="description" content="BK Media — end-to-end media and event solutions: broadcasting, LED screens, sound, photography, videography and digital marketing.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/home.js" defer></script>
+</head>
+<body class="bkx-home">
+<a href="index.html" class="bkx-home-logo"><img src="images/bkmlogo.png" alt="BK Media"></a>
+
+<section class="bkx-canvas" id="bkxCanvas">
+
+  <div class="bkx-slide bkx-slide--active">
+    <div class="bkx-canvas-bg" aria-hidden="true"><img src="images/event-fireworks.jpg" alt="Event production fireworks"></div>
+    <div class="container bkx-canvas-inner">
+      <p class="bkx-canvas-tagline"><span></span>Creative / Production / Digital</p>
+      <h1 class="bkx-canvas-headline">We turn ideas into<br><em class="bkx-slide-em">Experiences.</em></h1>
+      <p class="bkx-canvas-sub">From the first spark to the final frame, BK Media brings brands to life through production, visuals, experiences and digital creativity.</p>
+    </div>
+  </div>
+
+  <div class="bkx-slide">
+    <div class="bkx-canvas-bg" aria-hidden="true"><img src="images/home-slide-temple-event.jpg" alt="Dignitaries and saints at a temple event covered by BK Media"></div>
+    <div class="container bkx-canvas-inner">
+      <p class="bkx-canvas-tagline"><span></span>Live Broadcast / Photography / Videography</p>
+      <h1 class="bkx-canvas-headline">Every sacred moment,<br><em class="bkx-slide-em">Beautifully covered.</em></h1>
+      <p class="bkx-canvas-sub">From temple festivals to VIP visits — multi-camera live broadcasting, photography and videography that capture every moment as it happens.</p>
+    </div>
+  </div>
+
+  <div class="bkx-slide">
+    <div class="bkx-canvas-bg" aria-hidden="true"><img src="images/home-slide-stage-show.jpg" alt="Grand stage with LED screens, lighting and fireworks at a night event" style="object-position:center 85%"></div>
+    <div class="container bkx-canvas-inner">
+      <p class="bkx-canvas-tagline"><span></span>LED Screen / Sound / Live Production</p>
+      <h1 class="bkx-canvas-headline">Stages that light up<br><em class="bkx-slide-em">The Night.</em></h1>
+      <p class="bkx-canvas-sub">Giant LED walls, concert-grade sound and multi-camera live production — complete technical support for grand events, from setup to showtime.</p>
+    </div>
+  </div>
+
+  <div class="bkx-canvas-edgebar" aria-hidden="true"><span id="bkxCanvasProgress"></span></div>
+  <nav class="bkx-slider-nav" aria-label="Slide navigation">
+    <button class="bkx-slider-dot bkx-slider-dot--active" data-index="0" aria-label="Slide 1"></button>
+    <button class="bkx-slider-dot" data-index="1" aria-label="Slide 2"></button>
+    <button class="bkx-slider-dot" data-index="2" aria-label="Slide 3"></button>
+  </nav>
+</section>
+
+<section class="bkx-about" id="bkxAbout">
+  <div class="container bkx-about-grid">
+    <div class="bkx-about-brand reveal">
+      <div class="bkx-about-logo"><img src="images/bkmlogo.png" alt="BK Media — Connect Globally"></div>
+      <ul class="bkx-about-facts">
+        <li><strong>2019</strong><span>Founded</span></li>
+        <li><strong>120+</strong><span>Core Staff</span></li>
+        <li><strong>India</strong><span>Nationwide Crews</span></li>
+      </ul>
+    </div>
+    <div class="bkx-about-copy reveal">
+      <span class="bkx-kicker">02 — Who We Are</span>
+      <h2>One accountable team,<br><em>from concept to archive.</em></h2>
+      <p class="bkx-about-lead">BK Media is a full-service media and event-production company offering everything from concept and planning to live broadcasting, post-production, and secure archiving.</p>
+      <p>Founded in 2019, we provide photography, cinematography, AV films, motion graphics, and multi-camera broadcasting through a single, accountable team. With a 120+ core staff and the ability to scale crews nationwide, we deliver reliable, high-quality coverage supported by in-house control rooms, advanced networking, and strong data-security practices.</p>
+      <p>Our end-to-end workflows, redundant infrastructure, and compliance with all legal registrations make BK Media a trusted partner for large-scale events and creative media projects across India.</p>
+      <a href="about.html" class="bkx-text-link bkx-about-more">View About Us &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="bkx-services">
+  <div class="bkx-services-bg" aria-hidden="true"></div>
+  <span class="bkx-services-blob bkx-services-blob--a" aria-hidden="true"></span>
+  <span class="bkx-services-blob bkx-services-blob--b" aria-hidden="true"></span>
+  <div class="container bkx-section-head reveal">
+    <span class="bkx-kicker">03 — Nine Services, One Creative Universe</span>
+    <h2>What We Do</h2>
+  </div>
+  <div class="bkx-acc-wrap">
+  <button type="button" class="bkx-acc-arrow bkx-acc-arrow--prev" data-dir="-1" aria-label="Previous service">←</button>
+  <button type="button" class="bkx-acc-arrow bkx-acc-arrow--next" data-dir="1" aria-label="Next service">→</button>
+  <div class="services-accordion-viewport reveal">
+    <div class="services-accordion" id="homeServicesAccordion">
+      
+      <a class="accordion-panel" href="services/broadcasting.html">
+        <div class="accordion-media">
+          <img src="images/home-service-broadcasting.jpg" alt="Live Streaming &amp; Broadcasting">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">01</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a6 6 0 0 1 6 6c0 2.5-1.3 4.1-2 5h-8c-.7-.9-2-2.5-2-5a6 6 0 0 1 6-6z"/><circle cx="12" cy="8" r="2"/><path d="M8 22h8l-1-4h-6z"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Live Streaming &amp; Broadcasting</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/led-screen.html">
+        <div class="accordion-media">
+          <img src="images/home-service-led-screen.jpg" alt="LED Screen">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">02</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>LED Screen</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/sound.html">
+        <div class="accordion-media">
+          <img src="images/home-service-sound.jpg" alt="Sound Production">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">03</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.8"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Sound Production</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/photography.html">
+        <div class="accordion-media">
+          <img src="images/home-service-photography.jpg" alt="Photography">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">04</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Photography</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/videography.html">
+        <div class="accordion-media">
+          <img src="images/home-service-videography.jpg" alt="Videography">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">05</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Videography</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/post-production.html">
+        <div class="accordion-media">
+          <img src="images/home-service-post-production.jpg" alt="Post Production">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">06</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l16-3 1 4-16 3z"/><rect x="3" y="10" width="18" height="10" rx="1"/><path d="M7 10l-2-4M12 9l-2-4M17 8l-2-4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Post Production</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/short-films.html">
+        <div class="accordion-media">
+          <img src="images/home-service-short-films.jpg" alt="Short Films & Documentary">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">07</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Short Films & Documentary</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/digital-marketing.html">
+        <div class="accordion-media">
+          <img src="images/home-service-digital-marketing.jpg" alt="Digital Marketing">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">08</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M4 20h16"/><path d="M4 11l6-5 5 3 5-6"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Digital Marketing</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/it-infra.html">
+        <div class="accordion-media">
+          <img src="images/home-service-it-infra.jpg" alt="IT Infra">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">09</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v6M12 13l-6 4M12 13l6 4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>IT Infra</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/broadcasting.html">
+        <div class="accordion-media">
+          <img src="images/home-service-broadcasting.jpg" alt="Live Streaming &amp; Broadcasting">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">01</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a6 6 0 0 1 6 6c0 2.5-1.3 4.1-2 5h-8c-.7-.9-2-2.5-2-5a6 6 0 0 1 6-6z"/><circle cx="12" cy="8" r="2"/><path d="M8 22h8l-1-4h-6z"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Live Streaming &amp; Broadcasting</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/led-screen.html">
+        <div class="accordion-media">
+          <img src="images/home-service-led-screen.jpg" alt="LED Screen">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">02</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>LED Screen</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/sound.html">
+        <div class="accordion-media">
+          <img src="images/home-service-sound.jpg" alt="Sound Production">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">03</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.8"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Sound Production</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/photography.html">
+        <div class="accordion-media">
+          <img src="images/home-service-photography.jpg" alt="Photography">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">04</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Photography</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/videography.html">
+        <div class="accordion-media">
+          <img src="images/home-service-videography.jpg" alt="Videography">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">05</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Videography</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/post-production.html">
+        <div class="accordion-media">
+          <img src="images/home-service-post-production.jpg" alt="Post Production">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">06</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l16-3 1 4-16 3z"/><rect x="3" y="10" width="18" height="10" rx="1"/><path d="M7 10l-2-4M12 9l-2-4M17 8l-2-4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Post Production</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/short-films.html">
+        <div class="accordion-media">
+          <img src="images/home-service-short-films.jpg" alt="Short Films & Documentary">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">07</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Short Films & Documentary</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/digital-marketing.html">
+        <div class="accordion-media">
+          <img src="images/home-service-digital-marketing.jpg" alt="Digital Marketing">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">08</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M4 20h16"/><path d="M4 11l6-5 5 3 5-6"/></svg></div>
+          <div class="accordion-caption">
+            <h3>Digital Marketing</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+      <a class="accordion-panel" href="services/it-infra.html">
+        <div class="accordion-media">
+          <img src="images/home-service-it-infra.jpg" alt="IT Infra">
+          <div class="accordion-overlay"></div>
+          <span class="accordion-num">09</span>
+          <div class="accordion-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v6M12 13l-6 4M12 13l6 4"/></svg></div>
+          <div class="accordion-caption">
+            <h3>IT Infra</h3>
+            <span class="accordion-arrow">Explore →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+  </div>
+  <div class="container center bkx-acc-more">
+    <a href="services.html" class="bkx-text-link">View all services →</a>
+  </div>
+</section>
+
+<section class="bkx-work">
+  <div class="bkx-work-bg" aria-hidden="true"></div>
+  <span class="bkx-work-blob bkx-work-blob--a" aria-hidden="true"></span>
+  <span class="bkx-work-blob bkx-work-blob--b" aria-hidden="true"></span>
+  <span class="bkx-work-blob bkx-work-blob--c" aria-hidden="true"></span>
+  <span class="bkx-work-ring bkx-work-ring--a" aria-hidden="true"></span>
+  <span class="bkx-work-ring bkx-work-ring--b" aria-hidden="true"></span>
+  <span class="bkx-work-ring bkx-work-ring--c" aria-hidden="true"></span>
+  <span class="bkx-work-diagonal" aria-hidden="true"></span>
+  <span class="bkx-work-dot-accent bkx-work-dot-accent--a" aria-hidden="true"></span>
+  <span class="bkx-work-dot-accent bkx-work-dot-accent--b" aria-hidden="true"></span>
+  <div class="container bkx-section-head">
+    <span class="bkx-kicker">04 — The Work Wall</span>
+    <h2 class="reveal split-text">Work Showcase</h2>
+  </div>
+  <div class="container bkx-work-grid bkx-work-grid--photos" id="bkxWorkGrid">
+    <a class="bkx-work-item reveal" href="portfolio.html#mandvo-navratri">
+      <img src="images/work-umiya-performers.jpg" alt="Mandvo Navratri — Vishv Umiya Foundation, Jaspur">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Mandvo Navratri</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#gujarat-polo">
+      <img src="images/work-polo-trophy.jpg" alt="Gujarat Polo Tournament — winning team lifting the trophy" style="object-position:center 9%">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Gujarat Polo Tournament</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#holi-salangpur">
+      <img src="images/work-holi-salangpur-colours.jpg" alt="Holi in Salangpur — colour blasts over the temple">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Holi in Salangpur</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#king-of-salangpur">
+      <img src="images/work-salangpur-inauguration.jpg" alt="King of Salangpur inauguration">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>King of Salangpur Inauguration</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#sgvp-annual-function">
+      <img src="images/work-sgvp-fireworks.jpg" alt="SGVP Annual Function — fireworks over the campus">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>SGVP Annual Function</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#yatrik-bhuvan">
+      <img src="images/work-yatrik-bhuvan-ribbon.jpg" alt="Shri Gopalanand Swami Yatrik Bhuvan opening ceremony">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Yatrik Bhuvan Opening</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#mahuva-mahotsav">
+      <img src="images/work-mahuva-mandap.jpg" alt="Mahuva Mahotsav — decorated mandap and stage">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Mahuva Mahotsav</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#shatamrut-mahotsav">
+      <img src="images/work-shatamrut-mahotsav.jpg" alt="Shatamrut Mahotsav">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Shatamrut Mahotsav</h3></div>
+    </a>
+    <a class="bkx-work-item reveal" href="portfolio.html#gandhinagar-katha">
+      <img src="images/work-gandhinagar-katha.jpg" alt="Hanuman Chalisa Katha, Gandhinagar">
+      <span class="bkx-work-item-arrow">↗</span>
+      <div class="bkx-work-item-meta"><h3>Hanuman Chalisa Katha — Gandhinagar</h3></div>
+    </a>
+    <div class="bkx-work-follow" id="bkxWorkFollow" aria-hidden="true"><span>View Project</span></div>
+  </div>
+  <div class="container center" style="margin-top:36px;">
+    <a href="portfolio.html" class="bkx-text-link">View full portfolio →</a>
+  </div>
+</section>
+
+<section class="bkx-clients">
+  <span class="bkx-clients-blob bkx-clients-blob--a" aria-hidden="true"></span>
+  <div class="container bkx-section-head bkx-section-head--center reveal">
+    <span class="bkx-kicker">05 — The Client Universe</span>
+    <h2>Brands We've Teamed Up With</h2>
+  </div>
+  <div class="bkx-clients-wrap" id="bkxClientsWrap">
+    <div class="bkx-clients-track">
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">A</span><span class="bkx-client-card-name">Amar Swarn Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">A</span><span class="bkx-client-card-name">Anand Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Dholaka Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Dholeradham</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Droneshwar Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">E</span><span class="bkx-client-card-name">Exovin</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Gadhpurdham</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Gandhinagar Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Giribapu Katha</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Harinagar-Pij Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Hariprakash Swami Katha</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Himali Vyas Naik</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">J</span><span class="bkx-client-card-name">Jetalpur Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">J</span><span class="bkx-client-card-name">Junagadh Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">K</span><span class="bkx-client-card-name">Keisha Greens</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">A</span><span class="bkx-client-card-name">Amar Swarn Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">A</span><span class="bkx-client-card-name">Anand Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Dholaka Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Dholeradham</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">D</span><span class="bkx-client-card-name">Droneshwar Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">E</span><span class="bkx-client-card-name">Exovin</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Gadhpurdham</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Gandhinagar Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">G</span><span class="bkx-client-card-name">Giribapu Katha</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Harinagar-Pij Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Hariprakash Swami Katha</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">H</span><span class="bkx-client-card-name">Himali Vyas Naik</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">J</span><span class="bkx-client-card-name">Jetalpur Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">J</span><span class="bkx-client-card-name">Junagadh Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">K</span><span class="bkx-client-card-name">Keisha Greens</span></span>
+    </div>
+    <div class="bkx-clients-track bkx-clients-track--reverse">
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">K</span><span class="bkx-client-card-name">Kubernagar Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">L</span><span class="bkx-client-card-name">Lightshades Films</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">L</span><span class="bkx-client-card-name">Loyadham Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">M</span><span class="bkx-client-card-name">Mandvo Navratri</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">M</span><span class="bkx-client-card-name">Moksh Media</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">New Jersey Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Nexus</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Night Zero</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Nikol Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">P</span><span class="bkx-client-card-name">Paralight Pictures</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">P</span><span class="bkx-client-card-name">Prabhu Prasad</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">Radhika Fashion</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">Rajkot Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">RK Decorators</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sahaj Delight</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">K</span><span class="bkx-client-card-name">Kubernagar Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">L</span><span class="bkx-client-card-name">Lightshades Films</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">L</span><span class="bkx-client-card-name">Loyadham Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">M</span><span class="bkx-client-card-name">Mandvo Navratri</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">M</span><span class="bkx-client-card-name">Moksh Media</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">New Jersey Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Nexus</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Night Zero</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">N</span><span class="bkx-client-card-name">Nikol Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">P</span><span class="bkx-client-card-name">Paralight Pictures</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">P</span><span class="bkx-client-card-name">Prabhu Prasad</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">Radhika Fashion</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">Rajkot Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">R</span><span class="bkx-client-card-name">RK Decorators</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sahaj Delight</span></span>
+    </div>
+    <div class="bkx-clients-track">
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Saladit</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Salangpur Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Samved Media</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sardardham</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sarkar Jewellers</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">SGVP Gurukul</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">SJGP</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Soparivala</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vachnamrut Sound</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vadi Vadodara</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vadtal Mandir</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vibos</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vishv Umiya Foundation</span></span>
+      <span class="bkx-client-card"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Voscart Labs</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Saladit</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Salangpur Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Samved Media</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sardardham</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Sarkar Jewellers</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">SGVP Gurukul</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">SJGP</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">S</span><span class="bkx-client-card-name">Soparivala</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vachnamrut Sound</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vadi Vadodara</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vadtal Mandir</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vibos</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Vishv Umiya Foundation</span></span>
+      <span class="bkx-client-card" aria-hidden="true"><span class="bkx-client-card-mark">V</span><span class="bkx-client-card-name">Voscart Labs</span></span>
+    </div>
+  </div>
+</section>
+
+
+<div class="bkx-cf-wrap">
+<section class="bkx-final">
+  <div class="container bkx-final-grid">
+    <div class="bkx-final-inner reveal">
+      <span class="bkx-kicker bkx-final-kicker">06 — Let's Build Something</span>
+      <h2 class="split-text">YOUR NEXT IDEA<br>STARTS HERE.</h2>
+      <div class="bkx-final-row">
+        <a href="https://wa.me/919904399884" data-enquire class="bkx-final-cta bkx-magnetic">
+          <span class="bkx-magnetic-inner">Start a project <span class="bkx-final-cta-arrow">→</span></span>
+        </a>
+      </div>
+    </div>
+    <div class="bkx-final-badge reveal" aria-hidden="true">
+      <svg class="bkx-final-badge-ring" viewBox="0 0 200 200">
+        <defs><path id="bkxFinalBadgePath" d="M 100,100 m -80,0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/></defs>
+        <text><textPath href="#bkxFinalBadgePath">START A PROJECT • LET'S TALK • </textPath></text>
+      </svg>
+      <span class="bkx-final-badge-arrow">↗</span>
+    </div>
+  </div>
+</section>
+  <footer class="site-footer">
+    <div class="footer-glow footer-glow--a"></div>
+    <div class="footer-glow footer-glow--b"></div>
+    <div class="footer-dotgrid"></div>
+    <div class="footer-watermark-wrap" aria-hidden="true">
+      <span class="footer-watermark">BK Media</span>
+    </div>
+
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand footer-brand-mark"><img src="images/bkmlogo.png" alt="BK Media" class="brand-logo"></a>
+        <p>End-to-end media and event solutions designed to create impactful experiences and deliver results.</p>
+        <div class="social-row">
+          <a href="https://www.instagram.com/bkmediaofficial/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+          <a href="https://www.facebook.com/bkmediaservice" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M15 8h-2a2 2 0 0 0-2 2v10M9 14h6"/><path d="M15 2H5a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3V9"/></svg></a>
+          <a href="https://www.youtube.com/channel/UCrzkuT6tGQSt8lP7KbJAdKw" target="_blank" rel="noopener" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://in.linkedin.com/company/bk-media-company" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 0 1 4 0V17M11 12.5v4.5"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services/broadcasting.html">Live Streaming &amp; Broadcasting</a><a href="services/led-screen.html">LED Screen</a><a href="services/sound.html">Sound Production</a><a href="services/photography.html">Photography</a><a href="services/videography.html">Videography</a><a href="services/post-production.html">Post Production</a>
+      </div>
+      <div class="footer-col">
+        <h4>More Services</h4>
+        <a href="services/short-films.html">Short Films & Documentary</a><a href="services/digital-marketing.html">Digital Marketing</a><a href="services/it-infra.html">IT Infra</a>
+        <h4 class="footer-col-sub">Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="portfolio.html">Work Showcase</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col footer-col--contact">
+        <h4>Get in touch</h4>
+        <a href="mailto:connect@bkmedia.co.in" class="footer-contact-row">
+          <span class="footer-contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span>connect@bkmedia.co.in</span>
+        </a>
+        <a href="tel:+919904399884" class="footer-contact-row">
+          <span class="footer-contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 2 6a2 2 0 0 1 2-2z"/></svg></span>
+          <span>+91 99043 99884</span>
+        </a>
+        <div class="footer-contact-row footer-contact-row--address">
+          <span class="footer-contact-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.4"/></svg></span>
+          <span class="muted">Office No. 201-202, The Orion, Sarkhej - Gandhinagar Hwy, near Shree Balaji Temple, Ahmedabad, Gujarat 382481</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> BK Media. All rights reserved.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    </div>
+  </footer></div>
+<script src="js/main.js"></script>
+</body>
+</html>
