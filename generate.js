@@ -857,7 +857,7 @@ const portfolioBody = `
   <div class="container work-hero-inner reveal">
     <p class="work-hero-eyebrow"><span></span>Our Work</p>
     <h1>Selected <em>Productions.</em></h1>
-    <p class="work-hero-sub">Temples, festivals, stages and arenas. Pick a frame to step into the event.</p>    <div class="work-hero-stats">
+    <p class="work-hero-sub">Temples, festivals, stages and arenas. Pick a frame to step into the event.</p><a href="workcase2.html" class="work-year-btn">See events by year <b aria-hidden="true">&rarr;</b></a>    <div class="work-hero-stats">
       <div><strong>Many</strong><span>Featured Events</span></div>
       <div><strong>3 Lakh+</strong><span>Largest Gathering</span></div>
     </div>
