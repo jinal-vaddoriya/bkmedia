@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/events-2026.css">
 
 </head>
 <body>
@@ -41,6 +42,8 @@
   </div></section>
 
 <section class="wc2-bar"><div class="container"><div class="wc2-years" id="wc2Years" role="tablist" aria-label="Year"></div><div class="wc2-months" id="wc2Months" aria-label="Month"></div><p class="wc2-count" id="wc2Count" aria-live="polite"></p></div></section>
+
+<section class="y26" id="y26" aria-label="2026 events"></section>
 
 <section class="section work-events" id="portfolioGrid">
   <div class="container">
@@ -289,6 +292,7 @@
     </div>
   </footer>
 <script src="js/main.js"></script>
+<script src="js/events-2026.js"></script>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -348,6 +352,9 @@
       el.hidden=!ok;
       if(ok){shown++;el.querySelector('.work-event-num').textContent=('0'+shown).slice(-2);el.classList.toggle('work-event--flip',shown%2===0);}
     });
+    var wall=document.getElementById('y26');
+    wall.hidden=!(sy==='all'||sy==='2026');
+    if(!wall.hidden)shown+=+wall.getAttribute('data-extra')||0;
     empty.hidden=shown>0;
     cnt.textContent=shown+(shown===1?' event':' events')+(sy==='all'?'':' in '+(sm==='all'?sy:MN[+sm.slice(5)-1]+' '+sy));
   }
