@@ -24,7 +24,7 @@
      events:['Sarkar Jewellers','Dinesh Singhav Interview','Shabd ane Sur','Sopariwala','King of Salangpur Movie Launch','Sopariwala Influencer Shooting']}
   ];
   /* events that also have a full story further down the page */
-  var STORIES={'Shri Hanuman Chalisa Youth Katha – Valsad':'valsad-katha','Hanuman Jayanti 2026':'hanuman-jayanti-2026','Jay Shah Visit':'jay-shah-visit','ICC Chairman Jay Shah':'jay-shah-visit','178th Annual Patotsav':'patotsav-178','Jetalpur Avsar':'avsar-2026','Avsar 2026':'avsar-2026','Shopping Festival Opening':'shopping-festival-opening','Akhatrij – Salangpur':'akhatrij-salangpur','Holi 2026':'holi-salangpur','Polo Tournament':'gujarat-polo'};
+  var STORIES={'Chaitri Smayo':'chaitri-samaiyo','Shri Hanuman Chalisa Youth Katha – Valsad':'valsad-katha','Hanuman Jayanti 2026':'hanuman-jayanti-2026','Jay Shah Visit':'jay-shah-visit','ICC Chairman Jay Shah':'jay-shah-visit','178th Annual Patotsav':'patotsav-178','Jetalpur Avsar':'avsar-2026','Avsar 2026':'avsar-2026','Shopping Festival Opening':'shopping-festival-opening','Akhatrij – Salangpur':'akhatrij-salangpur','Holi 2026':'holi-salangpur','Polo Tournament':'gujarat-polo'};
   /* events with a photo get a large card: 'Event name': 'image path' */
   var PHOTOS={};
   /* events with their own section are left out of the card list */
