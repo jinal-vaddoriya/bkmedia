@@ -18,13 +18,17 @@
      events:['Youth Business Grand Summit','Sopariwalas – The Global Fusion','HYPX Exhibitions','Shopping Festival Opening','Gujarat University Convention and Exhibition Centre']},
     {key:'special',label:'Sports & Special',colors:['#9c36b5','#4a1a7a'],
      icon:'<path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8M9 18h6"/>',
-     events:['Polo Tournament','Jay Shah Visit','ICC Chairman Jay Shah','Avashar 2026','Variant Event']},
+     events:['Polo Tournament','Jay Shah Visit','ICC Chairman Jay Shah','Avsar 2026','Variant Event']},
     {key:'media',label:'Shoots & Media',colors:['#e64980','#6b1d5c'],
      icon:'<rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3z"/>',
      events:['Sarkar Jewellers','Dinesh Singhav Interview','Shabd ane Sur','Sopariwala','King of Salangpur Movie Launch','Sopariwala Influencer Shooting']}
   ];
   /* events that also have a full story further down the page */
-  var STORIES={'Holi 2026':'holi-salangpur','Polo Tournament':'gujarat-polo'};
+  var STORIES={'Shri Hanuman Chalisa Youth Katha – Valsad':'valsad-katha','Hanuman Jayanti 2026':'hanuman-jayanti-2026','Jay Shah Visit':'jay-shah-visit','ICC Chairman Jay Shah':'jay-shah-visit','178th Annual Patotsav':'patotsav-178','Jetalpur Avsar':'avsar-2026','Avsar 2026':'avsar-2026','Shopping Festival Opening':'shopping-festival-opening','Akhatrij – Salangpur':'akhatrij-salangpur','Holi 2026':'holi-salangpur','Polo Tournament':'gujarat-polo'};
+  /* events with a photo get a large card: 'Event name': 'image path' */
+  var PHOTOS={};
+  /* events with their own section are left out of the card list */
+  GROUPS.forEach(function(g){g.events=g.events.filter(function(n){return !STORIES[n];});});
   /* events listed more than once */
   var TIMES={'Sarkar Jewellers':2};
 
@@ -34,12 +38,13 @@
     var style='--c1:'+g.colors[0]+';--c2:'+g.colors[1];
     chips+='<button type="button" data-key="'+g.key+'" style="'+style+'">'+esc(g.label)+' <b>'+g.events.length+'</b></button>';
     g.events.forEach(function(name){
-      var story=STORIES[name],tag=story?'a':'div';
+      var story=STORIES[name],photo=PHOTOS[name],tag=story||photo?'a':'div';
       total++;
-      cards+='<'+tag+' class="y26-card" data-key="'+g.key+'" style="'+style+'"'+(story?' href="#'+story+'"':'')+'>'+
+      cards+='<'+tag+' class="y26-card'+(photo?' y26-card--photo':'')+'" data-key="'+g.key+'" style="'+style+'"'+(story?' href="#'+story+'"':photo?' href="'+photo+'" target="_blank" rel="noopener"':'')+'>'+
+        (photo?'<img src="'+photo+'" alt="'+esc(name)+'" loading="lazy">':'')+
         '<span class="y26-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+g.icon+'</svg></span>'+
         '<h3>'+esc(name)+'</h3>'+
-        '<p><span>'+esc(g.label)+(TIMES[name]?' · ×'+TIMES[name]:'')+'</span>'+(story?'<span class="y26-more">View story ↓</span>':'')+'</p></'+tag+'>';
+        '<p><span>'+esc(g.label)+(TIMES[name]?' · ×'+TIMES[name]:'')+'</span>'+(story?'<span class="y26-more">View story ↓</span>':photo?'<span class="y26-more">View photo ↗</span>':'')+'</p></'+tag+'>';
     });
   });
 
@@ -47,7 +52,7 @@
     '<span>From temple utsavs and kathas to summits, sports and shoots.</span></header>'+
     '<div class="y26-chips" aria-label="Event type">'+chips+'</div><div class="y26-grid">'+cards+'</div></div>';
   /* number of events that have no story of their own, for the page's event count */
-  box.setAttribute('data-extra',total-Object.keys(STORIES).length);
+  box.setAttribute('data-extra',total);
 
   box.querySelector('.y26-chips').addEventListener('click',function(e){
     var b=e.target.closest('button');
