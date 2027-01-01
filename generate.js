@@ -653,6 +653,9 @@ fs.writeFileSync(path.join(ROOT, 'services.html'), page({
 // ---------- INDIVIDUAL SERVICE PAGES ----------
 // Service pages with their own gallery photos (images/<file>-1..3.jpg)
 const GALLERIES = {
+  'sound': { file: 'sound-gallery',
+    titles: ['Line Array Rig', 'Front of House Mixing', 'Flown Line Array'],
+    alts: ['Line array speakers hung from a lighting truss', 'Digital mixing console facing a temple-style stage inside a large festival pavilion', 'Line array speakers chain-hoisted on a truss tower against a blue sky'] },
   'led-screen': { file: 'led-gallery',
     titles: ['Bhagwat Saptah, Ganeshpura', 'Krishna Stage Backdrop', 'GIFA Awards 2025'],
     alts: ['LED screens on the Rajtaj Parivar Bhagwat Saptah stage', 'LED backdrop showing Krishna with a flute, under a floral ceiling', 'LED stage for the GIFA 2025 film awards'] },
@@ -669,6 +672,7 @@ const GALLERIES = {
 
 // Service pages whose top photo differs from the home page one
 const HERO_PHOTOS = {
+  'sound': { file: 'sound-hero', shape: 'tall' },
   'it-infra': { file: 'it-infra-hero', shape: 'square' },
   'videography': { file: 'videography-hero', shape: 'tall' },
   'photography': { file: 'photography-hero', shape: 'tall' },
